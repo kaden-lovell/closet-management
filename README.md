@@ -1,5 +1,5 @@
 # Closet Management
 
-Local-only project for closet management workflows and tooling.
+iOS-first closet/wardrobe management app: photograph and catalog clothing items, tag and search them, compose outfits, and plan them on a calendar. Android/web may follow later.
 
-This repository has no remote and is intended for local development only.
+The project is in the research/planning phase; no application code or Xcode project exists yet. Architecture, stack, and codebase-organization decisions are documented with rationale in [research-documentation/ios-architecture-research.md](research-documentation/ios-architecture-research.md).
